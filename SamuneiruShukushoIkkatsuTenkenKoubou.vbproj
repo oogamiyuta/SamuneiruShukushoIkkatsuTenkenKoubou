@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>SamuneiruShukushoIkkatsuTenkenKoubou</RootNamespace>
+    <AssemblyName>SamuneiruShukushoIkkatsuTenkenKoubou</AssemblyName>
+    <StartupObject>SamuneiruShukushoIkkatsuTenkenKoubou.Program</StartupObject>
+    <MyType>Empty</MyType>
+    <OptionStrict>On</OptionStrict>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionInfer>On</OptionInfer>
+    <Nullable>disable</Nullable>
+    <Version>1.0.0</Version>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Product>サムネイル縮小一括点検工房</Product>
+    <Description>複数のサムネイル画像を指定サイズ・容量へ一括でそろえ、結果を点検一覧にするツール</Description>
+  </PropertyGroup>
+
+</Project>
